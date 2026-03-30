@@ -17,7 +17,7 @@ const About = () => {
     useEffect(() => {
         const interval = setInterval(() => {
             setIndex((prev) => (prev + 1) % roles.length);
-        }, 3000);
+        }, 2000);
         return () => clearInterval(interval);
     }, []);
 
@@ -70,20 +70,20 @@ const About = () => {
                     <h2 className="text-xl sm:text-2xl font-semibold mb-4">About Me</h2>
 
                     <p className="text-gray-300 leading-relaxed text-sm sm:text-base">
-                        Full Stack Developer specializing in building scalable,
-                        production-ready web applications using Next.js, React,
+                        python Full Stack Developer specializing in building scalable,
+                        production-ready web applications using Django, React,
                         and modern backend architectures.
                     </p>
 
                     <p className="text-gray-300 leading-relaxed text-sm sm:text-base">
-                        Experienced in designing secure authentication systems,
+                        hands-on practice in designing secure authentication systems,
                         optimizing performance, and implementing real-time systems
-                        using PostgreSQL, Redis, and Kafka.
+                        using PostgreSQL, Msql, SQL.
                     </p>
 
                     <p className="text-gray-300 mt-4 leading-relaxed text-sm sm:text-base">
                         Strong focus on clean architecture, system reliability,
-                        and DevOps practices.
+                        and AWS Practices and DSA.
                     </p>
                 </motion.div>
 

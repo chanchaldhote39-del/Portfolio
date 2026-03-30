@@ -3,37 +3,46 @@ import React, { useState } from "react";
 
 
 const projects = [
+   {
+    title: "Primium Django Blog",
+    tech: "Django, Python, Bootstrap, Tailwind CSS, FastAPI (Optional Backend)",
+    description: `A Django-based blog application that enables users to create, update, and manage blog posts efficiently. It includes features like user authentication, admin panel, and responsive design, ensuring a smooth content management experience.`,
+    github: "https://github.com/chanchaldhote39-del/Blog_Post",
+    liveDemo: "https://chanchal03.pythonanywhere.com/",
+  },
+  {
+    title: "Frontend Figma Design",
+    tech: "javascript, CSS, AI API, React.js, Tailwind CSS",
+    description: `Designed modern and user-friendly UI/UX layouts using Figma, focusing on clean design, responsiveness, and smooth user experience. The designs are structured for easy conversion into functional frontend applications using React and CSS.`,
+    github: "https://github.com/chanchaldhote39-del/Frontend_WebTask",
+    liveDemo: "https://frontendfigmadesign.vercel.app/",
+  },
+  {
+    title: "My Own Create Products managing API",
+    tech: "Django rest framework, Python ,Django",
+    description: `Developed a Course Management System API using Django Rest Framework, enabling CRUD operations for courses, users, and enrollments. Implemented RESTful APIs for efficient data handling and seamless integration with frontend applications.`,
+    github: "https://github.com/chanchaldhote39-del/Course-Management-System-API",
+    liveDemo: "http://127.0.0.1:8000/api/p1/products/",
+  },
   {
     title: "Current Weather Application",
-    tech: ", javascript, CSS, AI API",
-    description: `The Current Weather App is a simple and user-friendly web application that allows users to check real-time weather information for any city around the world. By entering a location, the app instantly fetches accurate weather data using a public weather API and displays it in a clean, responsive interface.`,
+    tech: "javascript, CSS, AI API",
+    description: `Developed a responsive Current Weather Application that fetches real-time weather data using API integration. It displays temperature, humidity, wind speed, and weather conditions for any location with a clean and user-friendly interface.`,
     github: "https://github.com/chanchaldhote39-del/Current_Weather_App",
     liveDemo: "https://current-weather-app-two.vercel.app/",
   },
   {
     title: "Employees-Task-Management-app",
-    tech: "React.js, Tailwind CSS, Gemini AI API",
-    description: `Developed an Employee Task Management Application using React, enabling admins/managers to assign, track, and manage tasks for employees with a dynamic and responsive UI. Implemented role-based dashboards, task status tracking, and real-time updates to improve team productivity and streamline workflow management.`,
+    tech: "React.js, Tailwind CSS, Javascipts, CSS",
+    description: `Developed an Employee Task Management application with local storage-based authentication. Users can log in, create, update, and manage tasks efficiently with data stored securely in the browser.`,
     github: "https://github.com/chanchaldhote39-del/Employees-Task-Management-app",
     liveDemo: "https://employeestaskmanagementapp.vercel.app/",
   },
   {
-    title: "PeriodCare – AI-Powered Menstrual Health Companion",
-    tech: "Next.js, React.js, Tailwind CSS, Gemini AI API, Ollama (Local LLM), FastAPI (Optional Backend)",
-    description: `An AI-driven menstrual health platform offering multi-language education,
-    symptom guidance, personalized recommendations, myth-busting, partner mode support,
-    and more to improve menstrual awareness and comfort.`,
-    github: "#",
-    liveDemo: "#",
-  },
-  {
-    title: "PeriodCare – AI-Powered Menstrual Health Companion",
-    tech: "Next.js, React.js, Tailwind CSS, Gemini AI API, Ollama (Local LLM), FastAPI (Optional Backend)",
-    description: `An AI-driven menstrual health platform offering multi-language education,
-    symptom guidance, personalized recommendations, myth-busting, partner mode support,
-    and more to improve menstrual awareness and comfort.`,
-    github: "#",
-    liveDemo: "#",
+    title: "Restaurent Receipes Management App",
+    tech: "Next.js, React.js, Tailwind CSS, FastAPI (Optional Backend)",
+    description: `Developed a Restaurant Recipes Management Application that allows users to add, update, and manage recipes with ease. The app features a clean UI and efficient data handling for better organization of restaurant menus.`,
+    github: "https://github.com/chanchaldhote39-del/Django-Receipe-Management-Project",
   },
 
 ];

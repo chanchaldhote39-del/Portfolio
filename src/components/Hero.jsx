@@ -5,6 +5,14 @@ import { motion } from 'framer-motion'
 import { assets } from '../assets/assets'
 
 const Hero = () => {
+
+    const handleScroll = (e) => {
+        e.preventDefault();
+        const section = document.getElementById("projects");
+        if (section) {
+            section.scrollIntoView({ behavior: "smooth" });
+        }
+    };
     return (
         <motion.div
             initial={{ opacity: 0, y: 50 }}
@@ -15,8 +23,8 @@ const Hero = () => {
             className='min-h-screen flex items-center pt-20 pb-16'
         >
 
-        <div className="absolute top-10 right-10 w-40 h-40 bg-cyan-400/20 blur-3xl rounded-full"></div>
-        <div className="absolute bottom-10 left-10 w-52 h-52 bg-pink-500/20 blur-3xl rounded-full"></div>
+        <div className="absolute top-10 right-10 w-40 h-40 bg-cyan-400/20 blur-3xl rounded-full pointer-events-none"></div>
+        <div className="absolute bottom-10 left-10 w-52 h-52 bg-pink-500/20 blur-3xl rounded-full pointer-events-none"></div>
 
         <div className='container mx-auto px-6 flex flex-col md:flex-row items-center justify-between'>
             
@@ -49,7 +57,8 @@ const Hero = () => {
                 {/* Buttons */}
                 <div className="flex space-x-6 mt-5">
                     <a
-                        href="#projects"
+                        href='#projects'
+                        onClick={handleScroll}   // ✅ FIX HERE
                         className="px-8 py-3 rounded-full text-white font-medium 
                         border-2 border-fuchsia-400 
                         shadow-[0_0_6px_#d946ef] 
@@ -99,3 +108,4 @@ const Hero = () => {
 }
 
 export default Hero
+

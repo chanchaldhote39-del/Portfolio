@@ -1,9 +1,41 @@
-
-
-import React from "react";
+import React, { useState } from "react";
 import { Mail, Phone, MapPin, Clock, Send } from "lucide-react";
 
 const Contact = () => {
+
+  const [name, setName] = useState("");
+  const [email, setEmail] = useState("");
+  const [message, setMessage] = useState("");
+
+  const handleSubmit = async (e) => {
+    e.preventDefault();
+
+    try {
+      const res = await fetch("http://127.0.0.1:8000/api/contact/", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify({
+          name,
+          email,
+          message,
+        }),
+      });
+
+      const data = await res.json();
+      alert(data.message);
+
+      setName("");
+      setEmail("");
+      setMessage("");
+
+    } catch (error) {
+      console.error(error);
+      alert("Error sending message");
+    }
+  };
+
   return (
     <section
       id="contact"
@@ -101,17 +133,24 @@ const Contact = () => {
             Send me a message
           </h2>
 
-          <form className="space-y-4">
+          {/* ✅ IMPORTANT CHANGE */}
+          <form onSubmit={handleSubmit} className="space-y-4">
+
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
               <input
                 type="text"
                 placeholder="Your Name"
                 className="bg-white/10 p-3 rounded-lg outline-none w-full"
+                value={name}
+                onChange={(e) => setName(e.target.value)}
               />
+
               <input
                 type="email"
                 placeholder="Your Email"
                 className="bg-white/10 p-3 rounded-lg outline-none w-full"
+                value={email}
+                onChange={(e) => setEmail(e.target.value)}
               />
             </div>
 
@@ -119,29 +158,20 @@ const Contact = () => {
               rows="5"
               placeholder="Tell me about your project..."
               className="w-full bg-white/10 p-3 rounded-lg outline-none"
+              value={message}
+              onChange={(e) => setMessage(e.target.value)}
             ></textarea>
 
-            <button className="flex items-center justify-center gap-2 px-6 py-3 rounded-lg bg-gradient-to-r from-blue-500 to-pink-500 hover:scale-105 transition w-full md:w-auto">
+            <button
+              type="submit"
+              className="flex items-center justify-center gap-2 px-6 py-3 rounded-lg bg-gradient-to-r from-blue-500 to-pink-500 hover:scale-105 transition w-full md:w-auto"
+            >
               <Send size={18} />
               Send Message
             </button>
+
           </form>
         </div>
-
-      </div>
-
-      {/* Bottom Text */}
-      <div className="flex justify-center items-center mt-10 px-4">
-        <p className="px-6 md:px-8 py-3 rounded-full 
-          bg-gradient-to-r from-[#0f172a] to-[#020617] 
-          border border-blue-500/30 
-          text-gray-300 text-sm md:text-base
-          shadow-[0_0_20px_rgba(59,130,246,0.2)]
-          backdrop-blur-md
-          text-center">
-          
-          Continuously learning and expanding my skill set
-        </p>
       </div>
 
     </section>

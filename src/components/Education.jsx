@@ -83,7 +83,7 @@ const Education = () => {
               </h2>
 
               <p className="text-purple-400 mt-2">
-                Mahatma Fule College Mahavidhalaya
+                Mahatma Fule College Mahavidhyalaya
               </p>
 
               <p className="text-gray-400 text-sm">
